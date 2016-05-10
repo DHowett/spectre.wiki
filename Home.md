@@ -8,8 +8,7 @@ Welcome to the ghostbin wiki!
   - Make sure the Ghostbin source is in your `GOPATH`. The `GOPATH` is explained further [in the Go documentation](https://golang.org/doc/code.html#GOPATH).
 4. Run `go get` from the Ghostbin directory.
   - If you get an error stating that `$GOPATH` is not set, see step 3.
-Run "go build". This should be the easiest step assuming Step 3 went off without a hitch.
-5. Run `go build`.
+5. Run `go build`. This should be the easiest step assuming Step 3 went off without a hitch.
 6. Ghostbin uses Pygments to syntax-highlight pastes. Pygments can be downloaded from [its project page](http://pygments.org/download/). Keep in mind the path to `pygmentize` as you install it.
   - Your local Linux distributor may have a pygments package. If you install the aforementioned package, the path to `pygmentize` will probably be something like `/usr/bin/pygmentize`.
   - Update Ghostbin's `languages.yml` to reflect the path to `pygmentize`.
